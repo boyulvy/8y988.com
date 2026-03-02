@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>人们资讯收集站</title>
+  <meta name="description" content="人们资讯收集站 — 汇聚科技、财经、社会、体育、娱乐、健康等多领域热门资讯" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="header-inner">
+      <div class="logo">人们资讯<span>收集站</span></div>
+      <div class="search-bar">
+        <input id="searchInput" type="search" placeholder="搜索资讯…" aria-label="搜索" />
+        <button id="searchBtn" aria-label="搜索">搜索</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Category nav -->
+  <nav class="category-nav" aria-label="分类导航">
+    <div class="category-nav-inner" id="categoryNav"></div>
+  </nav>
+
+  <!-- Main content -->
+  <main>
+    <!-- Article feed -->
+    <section aria-label="资讯列表">
+      <p class="section-title" id="feedTitle">最新资讯</p>
+      <div class="feed" id="feed" role="list"></div>
+    </section>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" aria-label="侧边栏">
+
+      <!-- Hot list -->
+      <div class="sidebar-block">
+        <h3>🔥 热搜榜</h3>
+        <ol class="hot-list" id="hotList"></ol>
+      </div>
+
+      <!-- News sources -->
+      <div class="sidebar-block">
+        <h3>📰 资讯来源</h3>
+        <div class="sources-grid" id="sourceGrid"></div>
+      </div>
+
+    </aside>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 人们资讯收集站 &nbsp;|&nbsp; 汇聚全网优质资讯，服务每一位读者</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
